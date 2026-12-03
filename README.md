@@ -12,30 +12,39 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
 
-### STEP-2:
-Select sketch option and choose create sketch
+1. Select file and click new file.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+2. Select sketch and choose create sketch.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+<img width="201" height="280" alt="WhatsApp Image 2026-12-03 at 7 05 54 PM" src="https://github.com/user-attachments/assets/4ad91bc7-da3b-43ed-b854-1a2ac6680b83" />
+     
+3. Select the XY plane.
 
-### STEP-5:
-Switch to drawing mode from design mode 
+4. Create the sketch using circle, line, trim operations as shown in figure.
+   
+5. Click create sketch and click rectangle.
+
+<img width="550" height="866" alt="WhatsApp Image 2026-11-30 at 3 59 24 PM" src="https://github.com/user-attachments/assets/a15a73db-5217-4ea0-ba51-40e584d3cd2c" />
+
+6. Draw the sketch for given dimension.
+  
+7. Apply finish sketch.
+
+<img width="437" height="293" alt="WhatsApp Image 2026-11-30 at 4 00 11 PM" src="https://github.com/user-attachments/assets/070967a2-88df-4de0-bb78-c1188e424ee5" />
+
+8. Use the extrude create the sketch.
           
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+9. Select the base view and position the model to project from base view 
+
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+
+<img width="722" height="721" alt="WhatsApp Image 2026-12-03 at 9 20 03 PM" src="https://github.com/user-attachments/assets/0fea0028-b065-4cc3-a3a2-46fd3d332041" />
 
 ## OUTPUT
+
+<img width="1132" height="771" alt="WhatsApp Image 2026-12-03 at 9 19 47 PM" src="https://github.com/user-attachments/assets/a54306b9-7c19-40ff-bd06-8370a00c369b" />
 
 
 ## RESULT:
